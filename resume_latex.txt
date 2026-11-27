@@ -1,0 +1,604 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Professional CV
+% LaTeX Template
+
+% Version 2.0 (8/5/13)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Trey Hunner (http://www.treyhunner.com/)
+%
+% Important note:
+% This template requires the resume.cls file to be in the same directory as the
+% .tex file. The resume.cls file provides the resume style used for structuring the
+% document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+\documentclass[12pt]{resume} % Use the custom resume.cls style
+\usepackage[left=0.3in,top= 0.5in,right=0.4in,bottom=0.29in]{geometry}% Document margins
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{multirow}
+% \usepackage{tabularx, colortbl}
+\usepackage[most]{tcolorbox}
+\addtolength{\parskip}{-0.5mm}
+% \tcbset{
+%     frame code={}
+%     center title,
+%     left=5pt,
+%     right=0pt,
+%     top=0pt,
+%     bottom=0pt,
+%     colback=gray!50,
+%     colframe=white,
+%     width=\dimexpr\textwidth\relax,
+%     enlarge left by=0mm,
+%     boxsep=3pt,
+%     arc=0pt,outer arc=0pt,
+%     }
+\tcbset{
+    frame code={}
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=-1pt,
+    colback=gray!40,
+    colframe=white,
+    % width=\dimexpr\textwidth\relax,
+    enlarge left by=0mm,
+    boxsep=3.5pt,
+    arc=0pt,outer arc=0pt,
+    }
+\renewcommand{\baselinestretch}{0.9}
+\usepackage{parskip}
+\setlength{\parskip}{0.25em}
+\newcommand{\tab}[1]{\hspace{0.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\begin{document}
+{\fontsize{9pt}{10pt}
+\vspace{-60pt}
+\begin{flushleft}
+\noindent {\huge\textbf{Ajay Singh}}
+\end{flushleft}
+\vspace{0.2em}
+{\large  Undergraduate}
+ \hspace{8.91cm}{\href{mailto:ajaysingh2542004@gmail.com}{\faEnvelopeO\ ajaysingh2542004@gmail.com} $|$ }\faPhone{\hspace{0.1cm}{+919024604398}}
+{\large Bachelor of Technology} %\hspace{7.5cm}%{\faEnvelopeO\ \href{mailto:ajaysingh2542004@gmail.com}{ajaysingh2542004@gmail.com} $|$ }
+{\hspace{11.0cm}
+{\href{https://www.linkedin.com/in/ajay-singh-b60732228/}{\faLinkedin\ Ajay Singh} $|$ }
+\hspace{-0.2cm}
+{\href{https://github.com/singhajay369}{\textbf{\faGithub } \text{singhajay369}}}}
+\hrule
+
+ \vspace{0.7em}
+% \noindent\rule[0.5ex]{\linewidth}{1pt}
+
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+% \textbf{\begin{tcolorbox}\MakeUppercase{\bf #Academic Qualifications}\end{tcolorbox}}
+% \MakeUppercase{\bf #academic qualifications} % Section title
+% \vspace{0.1em}
+% \hrule
+% \smallskip
+\begin{rSection}{Academic Qualifications}
+\vspace{-0.38em}
+\def\arraystretch{1.10}\begin{center}
+\hspace{-1.1em}
+\begin{tabular}{|p{2.8cm}|p{5.3cm}|p{7.0cm}|p{2.2cm}|}
+\hline
+\centering{\textbf{Year}} & \centering{\textbf{Degree/Certificate}} & \centering{\textbf{Institute}} & \hspace{0.495cm}{\textbf{CPI/$\%$}} \hspace{0.42cm}\\
+\hline
+\centering{2021 - 25}& \centering{Bachelor of Technology} & \centering{Arya College of Engg. and Research Center} & \hspace{0.475cm}{7.9/10}\\
+\hline
+\centering{2021} & \centering{Class XII(RBSE)} & \centering{PRJ Gyanajaya School, Beawar} & \hspace{0.63cm}{90.24$\%$}\\
+\hline
+\centering{2019} & \centering{Class X(CBSE)} & \centering{PRJ Gyanajaya School, Beawar} & \hspace{0.53cm}{79.98$\%$}\\
+\hline
+\end{tabular}
+\end{center}
+\end{rSection}
+\vspace{0.7em}
+% \end{rSection}
+% \vspace{-0.2em}
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Work Experience}
+\vspace{-0.4em}
+
+{\bf Data Analyst Intern}, {{\footnotesize \textit{}}\textbf{Analytics Career Connect}}\hfill {(Oct’25 – Nov’25)}
+\vspace{-0.5em}
+\begin{itemize}
+    \vspace{0.1em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Onboarding onto the analytics stack with a focus on Power BI and Python for initial data exploration. \\
+    \vspace{0.1em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Conducting data cleaning and Exploratory Data Analysis (EDA) on business datasets to assess quality.\\
+    \vspace{-0.8em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Assisting with requirement gathering and scoping for new HR and business analytics dashboards.
+\end{itemize}
+
+\vspace{0.8em}
+{\bf Power BI }, {{\footnotesize \textit{IT Intern}}, \textbf{GSR Business Services (P) Limited}}\hfill {(Jul'25 – Oct'25)}
+\vspace{-0.5em}
+\begin{itemize}
+    \vspace{0.1em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Engineered an interactive Power BI dashboard to track sales KPIs (revenue, profit) with dynamic, user-driven filters. \\
+    \vspace{0.1em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Designed visuals with multi-level drill-downs to analyze performance from district to salesperson.\\
+    \vspace{-0.8em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Leveraged Power BI's NLP (Q\&A) to facilitate natural language querying, providing instant, conversational data insights.
+\end{itemize}
+
+\vspace{0.8em}
+{\bf AWS Cloud Computing}, {{\footnotesize \textit{Cloud Intern}}, \textbf{LinuxWorld Informatics Pvt. Ltd. (Hybrid)}}\hfill{ (Jul'23 – Sep'23)}
+\vspace{-0.54em}
+\begin{itemize}
+    \vspace{0.1em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Implemented various \textbf{AWS services} with real-life use cases using \textbf{Python SDK (Boto3)}\\
+    \vspace{0.1em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Integrated AWS services with \textbf{DevOps} workflows and \textbf{AI applications} for cloud automation\\
+    \vspace{-0.8em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Automated deployment tasks and resource provisioning using scripted \textbf{Python-based automation tools}
+\end{itemize}
+\\
+
+\vspace{0.8em}
+{\bf Artificial Intelligence and Machine Learning}, {{\footnotesize \textit{AI/ML Intern}}, \textbf{Upflairs (Offline)}}\hfill{ (May'23 – Jul'23)}
+\vspace{-0.54em}
+\begin{itemize}
+    \vspace{0.1em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Implemented \textbf{regression and classification algorithms} using \textbf{scikit-learn} for predictive modeling\\
+    \vspace{0.1em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Built deep learning models for image classification using \textbf{OpenCV} and \textbf{TensorFlow}\\
+    \vspace{-0.8em}\hspace{-1.5em}{$\diamond$}\hspace{0.2em}Worked on \textbf{real-world datasets}, focusing on data preprocessing, model training, and evaluation
+\end{itemize}
+
+\end{rSection}
+
+
+%\end{rSubsection}
+
+\vspace{0.7em}
+    %  \diamond {\text{Secured rank in \textbf{top 5\%} in \textbf{Joint Entrance Examination (Advanced)}, 2019 among \textbf{1.73 Lakh} registered candidates}}\\
+     
+    %  \item The Beta version of Satyanweshi Chatbot Project was released publicly by IIT Kanpur, getting featured in many national dailies and RnD Newsletter of IIT Kanpur, receiving 1000+ queries in first week of launch
+    % \item Room Occupancy Detection and Audience Recognition Project with BARC India got featured in numerous print media channels and was covered in the official RnD newsletter of IIT Kanpur
+    % \item Academic Excellence Award and scholarship for 7 consecutive years till class XII
+\end{itemize}  
+\end{rSection}
+\vspace{0.7em}
+%------------------------------------------------
+\begin{rSection}{Key Projects}
+\vspace{-0.6em}
+
+{\textbf{AWS Cloud Automation with Chatbot}, {\scriptsize{Self-Project}}}\hfill{\hspace{8cm} (Jul'23 – Sep'23)}
+\vspace{-0.9em}
+\hspace{-0.2em}
+ \begin{rSubsection}{}{}{}{}
+    \def\arraystretch{1.20}
+\begin{tabular}{p{1.7cm}|p{16.8cm}}
+\multirow{-0.5}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{1.5em} \textbf{Objective}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}To automate AWS cloud operations using a chatbot interface controlled via voice and text commands.\\
+\hline
+\multirow{-1.8}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{-2.9em} \textbf{Approach}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Built a GUI-based chatbot using \textbf{Python (Tkinter)} integrated with AWS using \textbf{Boto3} \\
+& \vspace{-1.0em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Enabled voice commands using \textbf{SpeechRecognition} and \textbf{pyttsx3} to automate AWS tasks such as EC2 creation and termination\\
+\hline
+\multirow{-0.8}{*}{\parbox{2cm}{\hspace{-0.7em}\vspace{0.1em}\textbf{Outcome}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Developed a fully functional voice-driven cloud automation interface demonstrating real-world integration of cloud and NLP\\
+\end{tabular}
+\vspace{0.5em}
+\\
+
+{\textbf{Image-Based Disease Prediction Using Deep Learning}, {\scriptsize{Internship Project, Upflairs}}}\hfill{ (May'23 – Jul'23)}\\
+\vspace{-0.9em}
+\hspace{-0.2em}
+ \begin{rSubsection}{}{}{}{}
+    \def\arraystretch{1.20}
+\begin{tabular}{p{1.7cm}|p{16.8cm}}
+\multirow{-0.5}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{1.5em} \textbf{Objective}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}To predict disease occurrence using image classification techniques on X-ray datasets via deep learning.\\
+\hline
+\multirow{-1.8}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{-3.2em} \textbf{Approach}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Preprocessed X-ray datasets by applying grayscale normalization, resizing, and augmentation\\
+& \vspace{-1.0em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Built and trained \textbf{CNN models} using \textbf{TensorFlow} and \textbf{Keras}; evaluated using test-train split\\
+\hline
+\multirow{-0.8}{*}{\parbox{2cm}{\hspace{-0.7em}\vspace{-0.2em}\textbf{Outcome}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Achieved \textbf{89\% accuracy} on validation data, reinforcing practical understanding of DL in healthcare\\
+\end{tabular}
+\end{rSubsection}
+
+\end{rSubsection}
+\end{rSection}
+
+
+%\end{rSubsection}
+\\
+\\
+% \vspace{-0.8em}
+% {\bf \sffamily Patented Vehicle Disinfection Technology to curb COVID19, For startup: Agnys Waste Management Pvt Ltd}\hfill{\em (Sept'20 - Oct'20)}
+%  \begin{itemize}
+%   \item \vspace{-0.3em} \textbf{Explored} and \textbf{discussed} with project team members on how can this technology be of \textbf{help} in disinfecting vehicles \textbf{effectively} and \textbf{easily} using \textbf{UV Rays} and make \textbf{life safer} in \textbf{vehicles} in \textbf{pandemics} like \textbf{COVID-19}
+%     \item \vspace{-0.2em} \textbf{Collaborated} with the project team members on how to promote the product and what type of \textbf{advertisements} would make it \textbf{easy} in \textbf{understanding} the \textbf{importance} of the product considering \textbf{safety of life}
+%     \item \vspace{-0.2em} Explainer video was \textbf{released publicly}, product's \textbf{reach increased} and the company got a whole \textbf{lot of clients}
+%     \end{itemize}
+\end{rSection}
+\vspace{-0.8em}
+%----------------------------------------------------------------------------------------
+%	RESEARCH EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+%	TECHNICAL STRENGTHS
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Technical Skills}
+\vspace{0.3em}
+\begin{tabular}{ @{} l @{\hspace{3ex}} l }
+{\sffamily \textbf{Programming Skills}}: Python, SQL & \\
+{\sffamily  \textbf{Libraries}}: Pandas, Numpy, OpenCV, Scikit-learn, TensorFlow, Tkinter, Pyttsx3, Boto3 \\
+{\sffamily \textbf{Software and Tools}}: AWS, GitHub, Jupyter Notebook, Google Colab, MS Excel (Advanced), Power BI
+\end{tabular}
+\end{rSection}
+
+\vspace{-0.5em}
+%----------------------------------------------------------------------------------------
+%\vspace{-1em}
+%\begin{rSection}{Positions Of Responsibility}
+%\vspace{-0.3em}
+%\begin{itemize}
+%\item Manager, Undergraduate Academics Wing, IIT Kanpur \hfill{\em Mar 2020 - present} %\hspace{2.1cm} \\
+%\item Senator B.Tech/B.Sc Y18, Students Gymkhana, IIT Kanpur (Elected Representative) \hfill{\em Mar 2020 - present}%\hspace{1.3cm}
+%\item Student Guide, Counselling Service, IIT Kanpur \hfill{\em July 2019 - present} % \hspace{3.5cm} 
+%\item Secretary, English Literary Society, IIT Kanpur \hfill{\em Apr 2019 - May 2019} %\hspace{3.6cm} 
+% \item \textbf{Senior Executive, Techkriti, IIT Kanpur}\hfill{\em Jan 2019 - Mar 2019}%\hspace{5.1cm} 
+%\end{itemize}
+%\end{rSection}
+%\vspace{-1.1em}
+
+%------------------------------------------------
+
+%	RELEVANT COURSEWORK
+%----------------------------------------------------------------------------------------
+% \MakeUppercase{\bf #Relevant Courses} % Section title
+% \sectionlineskip
+% \hrule
+\begin{rpSection}{Achievements}
+
+\textbf{Finalist - Rajasthan Police Hackathon 1.0} 
+\\ \hspace{0.2em}Achieved Finalist in a 36-hours offline hackathon in Jaipur, organized by Rajasthan Police.
+\end{rpSection}
+\vspace{0.7em}
+
+
+
+
+
+\begin{rpSection}{Relevant Courses}{\hspace{-1.9cm}{\textit{*Ongoing courses}, {$\dagger$} \textit{ Certified course}}}
+\vspace{0.3em}
+\begin{tabular}{p{8cm} p{8cm}}
+\textbf{Completed Courses} & \textbf{Ongoing Courses} \\
+
+\hline \\
+Complete Data Science, ML, DL, NLP Bootcamp {$\dagger$} & Google Data Analytics Professional Certificate * \\
+Python for Data Science and ML {$\dagger$} & IBM Data Science Professional Certificate * \\
+AWS Cloud Computing Fundamentals {$\dagger$} & \\
+AI/ML Foundations – Upflairs {$\dagger$} & \\
+GitHub Advanced Security {$\dagger$} & \\
+\end{tabular}
+\end{rpSection}
+\vspace{0.7em}
+
+
+
+% \end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	ACADEMIC ACHIEVEMENTS SECTION
+%----------------------------------------------------------------------------------------
+% \begin{rSection}{Extra-Curricular Activities}
+% \vspace{0.3em}
+% % \MakeUppercase{\bf #Extra-Curricular Activities} % Section title
+% % \textbf{\begin{tcolorbox}\MakeUppercase{\bf #Extra-Curriculur Activities}\end{tcolorbox}}
+% \vspace{0.3em}
+% % \hrule
+% % \smallskip
+% \vspace{-1.8em}
+% \def\arraystretch{0.94}
+% % \newcolumntype{s}{p{1.8cm}}
+% \begin{center}
+% \begin{tabular}{p{2cm}|p{16.7cm}}
+% %\begin{tabular}{c|c}
+% \hspace{0.05em}\textbf{Academics} &\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Designed and built a working \textbf{model} of \textbf{bot} to perform tasks like stacking ,lifting,wedge-climbing taking instructions from circuits for \textbf{Takneek'20} (inter-hall level competition) \\
+% \hline
+% \multirow{-0.8}{*}{ \parbox{2cm}{ \hspace{-0.5em} \vspace{1.2em}\textbf{Cultural}}} & \vspace{-0.6em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Bagged overall II position in Group Dance competition, and II position in Design and Animation's 48 Hrs \\ & 
+% \hspace{0.3em}competition in  \textbf{Galaxy’20}, the inter-hall cultural fest\\
+
+% %\multirow{-1.9}{*}{ \parbox{2cm}{ \hspace{-0.5em} \vspace{1.2em}\textbf{Cultural}}} & \textbullet\ Assisted in the \textbf{ambitious} and one of its kind long-term project “\textbf{UNSAID}” as designer and animator.\\
+% \hline
+% \multirow{-1}{*}{ \parbox{2cm}{ \hspace{-0.1em}\textbf{Sports}}} & \vspace{-0.6em}\hspace{-0.5em}{$\diamond$}\hspace{-0.2em} Trained and disciplined in the \textbf{National Cadet Corps (NCC)} in IIT Kanpur for the year (2019-20)\\
+% %& \textbullet\  Bagged overall I position in \textbf{Agaaz}(Inter-hall level competition)
+% \end{tabular}
+% \end{center}
+% \vspace{-0.8em}
+% \end{rSection}
+}
+% %------------------------------------------------
+\end{document}
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+\begin{rSection}{Key Projects}
+\vspace{-0.5em}
+
+{\textbf{Logistics Optimization \& Delay Analytics (Amazon)} \textbar{} \textit{SQL, CTEs}}\hfill{(Oct'25)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Optimized delivery routes and identified supply chain bottlenecks using SQL (CTEs, Window Functions) to rank order delays.
+    \item Developed KPIs for on-time delivery percentages, isolating the top 3 least efficient routes and bottleneck warehouses.
+\end{list}
+\vspace{0.4em}
+
+{\textbf{Retail Customer Retention Analytics (TESCO)} \textbar{} \textit{Power BI, DAX}}\hfill{(Nov'25)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Built an interactive BI dashboard utilizing a One-to-Many Star Schema integrating customer demographics and transactions.
+    \item Formulated custom DAX measures to calculate Customer Lifetime Value (CLV) and segment churn risk across store types.
+\end{list}
+\vspace{0.4em}
+
+{\textbf{Financial Risk \& Transaction Behavior (Barclays)} \textbar{} \textit{Python, Pandas}}\hfill{(Dec'25)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Cleaned transactional datasets and calculated balance volatility to proactively assess and categorize customer account risks.
+    \item Applied Z-score and IQR statistical methods to detect anomalies, flagging irregular withdrawal patterns and overdraft incidents.
+\end{list}
+\vspace{0.4em}
+
+{\textbf{Social Media ROI \& Strategic Branding (PepsiCo)} \textbar{} \textit{Advanced Excel}}\hfill{(Jan'25)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Created a Social Media Intelligence Solution to aggregate cross-platform data and critically evaluate marketing campaign ROI.
+    \item Analyzed ad spend against follower growth using trend analysis to deliver actionable, data-backed budget allocation recommendations.
+\end{list}
+
+
+{\textbf{AWS Cloud Automation with Chatbot} \textbar{} \textit{Python, AWS Boto3, NLP}}\hfill{(Jul'23 – Sep'23)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Built a GUI-based chatbot using Python (Tkinter) and integrated it with AWS via the Boto3 SDK for programmatic cloud management.
+    \item Enabled NLP voice commands (using SpeechRecognition and pyttsx3) to seamlessly automate AWS infrastructure tasks, including EC2 creation and termination.
+\end{list}
+\vspace{0.4em}
+
+{\textbf{Image-Based Disease Prediction} \textbar{} \textit{Deep Learning, TensorFlow, OpenCV}}\hfill{(May'23 – Jul'23)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Engineered a Convolutional Neural Network (CNN) using TensorFlow and Keras to predict disease occurrence from complex X-ray datasets.
+    \item Executed rigorous data preprocessing (grayscale normalization, resizing, augmentation) to achieve 89\% validation accuracy.
+\end{list}
+
+\end{rSection}
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+\begin{rpSection}{Achievements}
+
+\textbf{Finalist - Rajasthan Police Hackathon 1.0} 
+\\ \hspace{-0.9em}Achieved Finalist in a 36-hours offline hackathon in Jaipur, organized by Rajasthan Police.
+\end{rpSection}
+\vspace{-0.7em}
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+\begin{rpSection}{Relevant Courses}{\hspace{-1.9cm}{\textit{*Ongoing courses}, {$\dagger$} \textit{ Certified course}}}
+\vspace{-0.5em}
+\begin{tabular}{p{8cm} p{8cm}}
+\textbf{Completed Courses} & \textbf{Ongoing Courses} \\
+
+\hline 
+Complete Data Science, ML, DL, NLP Bootcamp {$\dagger$} & Google Data Analytics Professional Certificate * \\
+Python for Data Science and ML {$\dagger$} & IBM Data Science Professional Certificate * \\
+AWS Cloud Computing Fundamentals {$\dagger$} & Internshala Data Science Course *\\
+AI/ML Foundations – Upflairs {$\dagger$} & \\
+GitHub Advanced Security {$\dagger$} & \\
+\end{tabular}
+\end{rpSection}
+
+
+
+
+
+
+
+
+\begin{rSection}{Relevant Courses}
+\vspace{-0.5em}
+\hfill {\footnotesize \textit{*Ongoing courses, $\dagger$ Certified course}}
+\vspace{0.3em}
+
+\noindent
+\begin{tabular}{@{} p{8.5cm} p{8.5cm} @{}}
+\textbf{Completed Courses} & \textbf{Ongoing Courses} \\
+\hline
+Complete Data Science, ML, DL, NLP Bootcamp $\dagger$ & Google Data Analytics Professional Certificate * \\
+Python for Data Science and ML $\dagger$ & IBM Data Science Professional Certificate * \\
+AWS Cloud Computing Fundamentals $\dagger$ & Internshala Data Science Course * \\
+AI/ML Foundations -- Upflairs $\dagger$ & \\
+GitHub Advanced Security $\dagger$ & \\
+\end{tabular}
+\end{rSection}
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+box project representation 
+
+line no. 173 - 230
+
+
+
+\begin{rSection}{Key Projects}
+\vspace{-0.6em}
+
+{\textbf{AWS Cloud Automation with Chatbot}, {\scriptsize{Self-Project}}}\hfill{\hspace{8cm} (Jul'23 – Sep'23)}
+\vspace{-0.9em}
+\hspace{-0.2em}
+ \begin{rSubsection}{}{}{}{}
+    \def\arraystretch{1.20}
+\begin{tabular}{p{1.7cm}|p{16.8cm}}
+\multirow{-0.5}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{1.5em} \textbf{Objective}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}To automate AWS cloud operations using a chatbot interface controlled via voice and text commands.\\
+\hline
+\multirow{-1.8}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{-2.9em} \textbf{Approach}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Built a GUI-based chatbot using \textbf{Python (Tkinter)} integrated with AWS using \textbf{Boto3} \\
+& \vspace{-1.0em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Enabled voice commands using \textbf{SpeechRecognition} and \textbf{pyttsx3} to automate AWS tasks such as EC2 creation and termination\\
+\hline
+\multirow{-0.8}{*}{\parbox{2cm}{\hspace{-0.7em}\vspace{0.1em}\textbf{Outcome}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Developed a fully functional voice-driven cloud automation interface demonstrating real-world integration of cloud and NLP\\
+\end{tabular}
+\vspace{0.1em}
+\\
+
+{\textbf{Image-Based Disease Prediction Using Deep Learning}, {\scriptsize{Internship Project, Upflairs}}}\hfill{ (May'23 – Jul'23)}\\
+\vspace{-0.9em}
+\hspace{-0.2em}
+ \begin{rSubsection}{}{}{}{}
+    \def\arraystretch{1.20}
+\begin{tabular}{p{1.7cm}|p{16.8cm}}
+\multirow{-0.5}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{1.5em} \textbf{Objective}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}To predict disease occurrence using image classification techniques on X-ray datasets via deep learning.\\
+\hline
+\multirow{-1.8}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{-3.2em} \textbf{Approach}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Preprocessed X-ray datasets by applying grayscale normalization, resizing, and augmentation\\
+& \vspace{-1.0em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Built and trained \textbf{CNN models} using \textbf{TensorFlow} and \textbf{Keras}; evaluated using test-train split\\
+\hline
+\multirow{-0.8}{*}{\parbox{2cm}{\hspace{-0.7em}\vspace{-0.2em}\textbf{Outcome}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Achieved \textbf{89\% accuracy} on validation data, reinforcing practical understanding of DL in healthcare\\
+\end{tabular}
+\end{rSubsection}
+
+\end{rSubsection}
+\end{rSection}
+
+
+%\end{rSubsection}
+
+
+% \vspace{-0.8em}
+% {\bf \sffamily Patented Vehicle Disinfection Technology to curb COVID19, For startup: Agnys Waste Management Pvt Ltd}\hfill{\em (Sept'20 - Oct'20)}
+%  \begin{itemize}
+%   \item \vspace{-0.3em} \textbf{Explored} and \textbf{discussed} with project team members on how can this technology be of \textbf{help} in disinfecting vehicles \textbf{effectively} and \textbf{easily} using \textbf{UV Rays} and make \textbf{life safer} in \textbf{vehicles} in \textbf{pandemics} like \textbf{COVID-19}
+%     \item \vspace{-0.2em} \textbf{Collaborated} with the project team members on how to promote the product and what type of \textbf{advertisements} would make it \textbf{easy} in \textbf{understanding} the \textbf{importance} of the product considering \textbf{safety of life}
+%     \item \vspace{-0.2em} Explainer video was \textbf{released publicly}, product's \textbf{reach increased} and the company got a whole \textbf{lot of clients}
+%     \end{itemize}
+
+\vspace{-1.9em}
+%----------------------------------------------------------------------------------------
+%	RESEARCH EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+%	TECHNICAL STRENGTHS
+%----------------------------------------------------------------------------------------
+
+
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+\begin{rSection}{Key Projects}
+\vspace{-0.5em}
+
+{\textbf{Logistics Optimization \& Delay Analytics (Amazon)} \textbar{} \textit{SQL, CTEs}}\hfill{(Aug'23 – Oct'23)}
+\vspace{-0.1em}
+\begin{list}{$\diamond$}{\leftmargin=0.1em \itemsep=-0.1em}
+    \item Optimized delivery routes and identified supply chain bottlenecks using SQL to rank order delays.
+    \item Developed KPIs for on-time delivery percentages, isolating the top 3 least efficient routes and bottleneck warehouses.
+\end{list}
+\vspace{0.1em}
+
+{\textbf{Retail Customer Retention Analytics (TESCO)} \textbar{} \textit{Power BI, DAX}}\hfill{(Oct'23 – Dec'23)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Built an interactive BI dashboard utilizing a One-to-Many Star Schema integrating customer demographics and transactions.
+    \item Formulated custom DAX measures to calculate Customer Lifetime Value (CLV) and segment churn risk across store types.
+\end{list}
+\vspace{0.4em}
+
+{\textbf{Financial Risk \& Transaction Behavior (Barclays)} \textbar{} \textit{Python, Pandas}}\hfill{(Jan'24 – Mar'24)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Cleaned transactional datasets and calculated balance volatility to proactively assess and categorize customer account risks.
+    \item Applied Z-score and IQR statistical methods to detect anomalies, flagging irregular withdrawal patterns and overdraft incidents.
+\end{list}
+\vspace{0.4em}
+
+{\textbf{Social Media ROI \& Strategic Branding (PepsiCo)} \textbar{} \textit{Advanced Excel}}\hfill{(Apr'24 – May'24)}
+\vspace{-0.5em}
+\begin{list}{$\diamond$}{\leftmargin=1.2em \itemsep=-0.2em}
+    \item Created a Social Media Intelligence Solution to aggregate cross-platform data and critically evaluate marketing campaign ROI.
+    \item Analyzed ad spend against follower growth using trend analysis to deliver actionable, data-backed budget allocation recommendations.
+\end{list}
+
+\end{rSection}
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+\begin{rSection}{Key Projects}
+\vspace{-0.6em}
+
+{\textbf{AWS Cloud Automation with Chatbot}, {\scriptsize{Self-Project}}}\hfill{\hspace{8cm} (Jul'23 – Sep'23)}
+\vspace{-0.9em}
+\hspace{-0.2em}
+ \begin{rSubsection}{}{}{}{}
+    \def\arraystretch{1.20}
+\begin{tabular}{p{1.7cm}|p{16.8cm}}
+\multirow{-0.5}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{1.5em} \textbf{Objective}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}To automate AWS cloud operations using a chatbot interface controlled via voice and text commands.\\
+\hline
+\multirow{-1.8}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{-2.9em} \textbf{Approach}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Built a GUI-based chatbot using \textbf{Python (Tkinter)} integrated with AWS using \textbf{Boto3} \\
+& \vspace{-1.0em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Enabled voice commands using \textbf{SpeechRecognition} and \textbf{pyttsx3} to automate AWS tasks such as EC2 creation and termination\\
+\hline
+\multirow{-0.8}{*}{\parbox{2cm}{\hspace{-0.7em}\vspace{0.1em}\textbf{Outcome}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Developed a fully functional voice-driven cloud automation interface demonstrating real-world integration of cloud and NLP\\
+\end{tabular}
+\vspace{0.5em}
+\\
+
+{\textbf{Image-Based Disease Prediction Using Deep Learning}, {\scriptsize{Internship Project, Upflairs}}}\hfill{ (May'23 – Jul'23)}\\
+\vspace{-0.9em}
+\hspace{-0.2em}
+ \begin{rSubsection}{}{}{}{}
+    \def\arraystretch{1.20}
+\begin{tabular}{p{1.7cm}|p{16.8cm}}
+\multirow{-0.5}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{1.5em} \textbf{Objective}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}To predict disease occurrence using image classification techniques on X-ray datasets via deep learning.\\
+\hline
+\multirow{-1.8}{*}{ \parbox{2cm}{ \hspace{-1.3em} \vspace{-3.2em} \textbf{Approach}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Preprocessed X-ray datasets by applying grayscale normalization, resizing, and augmentation\\
+& \vspace{-1.0em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Built and trained \textbf{CNN models} using \textbf{TensorFlow} and \textbf{Keras}; evaluated using test-train split\\
+\hline
+\multirow{-0.8}{*}{\parbox{2cm}{\hspace{-0.7em}\vspace{-0.2em}\textbf{Outcome}}} & \vspace{-0.8em}\hspace{-0.5em}{$\diamond$}\hspace{0.2em}Achieved \textbf{89\% accuracy} on validation data, reinforcing practical understanding of DL in healthcare\\
+\end{tabular}
+\end{rSubsection}
+
+\end{rSubsection}
+\end{rSection}
+
+
+%\end{rSubsection}
+\\
+\\
+% \vspace{-0.8em}
+% {\bf \sffamily Patented Vehicle Disinfection Technology to curb COVID19, For startup: Agnys Waste Management Pvt Ltd}\hfill{\em (Sept'20 - Oct'20)}
+%  \begin{itemize}
+%   \item \vspace{-0.3em} \textbf{Explored} and \textbf{discussed} with project team members on how can this technology be of \textbf{help} in disinfecting vehicles \textbf{effectively} and \textbf{easily} using \textbf{UV Rays} and make \textbf{life safer} in \textbf{vehicles} in \textbf{pandemics} like \textbf{COVID-19}
+%     \item \vspace{-0.2em} \textbf{Collaborated} with the project team members on how to promote the product and what type of \textbf{advertisements} would make it \textbf{easy} in \textbf{understanding} the \textbf{importance} of the product considering \textbf{safety of life}
+%     \item \vspace{-0.2em} Explainer video was \textbf{released publicly}, product's \textbf{reach increased} and the company got a whole \textbf{lot of clients}
+%     \end{itemize}
+\end{rSection}
+\vspace{-0.8em}
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
